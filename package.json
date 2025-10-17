@@ -1,0 +1,27 @@
+{
+	"name": "frog-byte-dark-theme",
+	"displayName": "Frog Byte Dark",
+	"publisher": "tuPublisherID",
+	"version": "1.0.0",
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"description": "OpenAI DevDay 2025 inspired theme",
+	"categories": [
+		"Themes"
+	],
+	"icon": "icon.png",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/sinnick/frog-byte-dark"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Frog Byte Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/frog-byte-dark-color-theme.json"
+			}
+		]
+	}
+}
