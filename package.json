@@ -1,7 +1,7 @@
 {
 	"name": "frog-byte-dark-theme",
 	"displayName": "Frog Byte Dark",
-	"publisher": "tuPublisherID",
+	"publisher": "sinnick",
 	"version": "1.0.0",
 	"engines": {
 		"vscode": "^1.80.0"
